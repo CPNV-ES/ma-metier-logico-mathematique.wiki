@@ -1,11 +1,15 @@
 # Journal de travail MA-Métier
 ## Semaine 1
 ### 13.01.26
-#### Matin
-blabla
 #### Après-midi
-blabla
+Prise de connaissance du cahier des charges 
 
 ### 14.01.26
 #### Matin
+Prise de connaissance du MVC, les règles commit github et gitflow
 #### Après-midi
+Réalisation du MCD
+
+### 14.01.26
+#### Matin
+Réalisation du MLD
