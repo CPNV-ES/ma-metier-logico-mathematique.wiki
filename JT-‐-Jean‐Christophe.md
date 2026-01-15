@@ -10,6 +10,6 @@ Prise de connaissance du MVC, les règles commit github et gitflow
 #### Après-midi
 Réalisation du MCD
 
-### 14.01.26
+### 15.01.26
 #### Matin
 Réalisation du MLD
