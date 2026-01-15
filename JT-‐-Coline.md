@@ -8,7 +8,7 @@ Absente (prise de connaissance des documents fournis).
 
 ### 13.01.26
 #### Matin
-Premier briefing, prise en main du site Figma pour la maquette de design.
+Premier briefing, prise en main du site Figma pour la maquette de design, travail sur la première maquette.
 #### Après-midi
 Cours théoriques (pas d'avancée pour le projet).
 
