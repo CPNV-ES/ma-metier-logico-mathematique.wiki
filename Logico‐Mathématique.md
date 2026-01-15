@@ -24,10 +24,16 @@ Laravel offre de meilleurs possibilités de gestions pour une application web. L
 ## 3. Gestion de projet
 ### 3.1 Rôles et responsabilités
 ### 3.2 Répartition des tâches
+Coline prépare le prototype figma pour pouvoir présenter la maquette aux clientes. Elle s'occupera également du visuel du frontend.
+Jean-Christophe s'occupe du MCD et MLD de notre base de données. Il rejoindra Coline pour le visuel du frontend.
+Julien gère l'équipe, les différents outils de gestion et met en place les environnements de travail. Il s'occupe également du backend et de l'insertion de la base de données sur Laravel.
+Camille écrit la documentation et se charge également du backend.
 ### 3.3 Outils utilisés
 #### 3.3.1 Microsoft Teams
+Un canal Teams est utilisé pour faciliter la communication entre les membres du groupes et partager divers documents et ressources. Il permet aussi une communication plus simple avec le chef de projet Julien Savary.
 #### 3.3.2 GitHub
 #### 3.3.3 GitHub Projects
+GitHub Projects est utilisé pour gérer les tâches, qui fait quoi et leur avancée. C'est Julien qui se charge majoritairement de la rédaction des issues et user stories.
 ### 3.4 Planification (jalons, sprints, livrables)
 
 ## 4. Développement
