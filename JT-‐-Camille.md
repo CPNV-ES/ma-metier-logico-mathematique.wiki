@@ -26,3 +26,5 @@
 #### Matin
 - Nous avons terminé la configuration de l'environnement de travail sur ma machine.
 - J'ai commencé ma première issue du projet.
+- J'ai pu réaliser 2 user stories de mon issue.
+- Nous avons fait une review du MCD/MLD.
