@@ -2,9 +2,9 @@
 ## Semaine 1
 ### 12.01.26
 #### Matin
-Absente (pas d'avancée sur le projet)
+Absente (pas d'avancée sur le projet).
 #### Après-midi
-Absente (prise de connaissance des documents fournis)
+Absente (prise de connaissance des documents fournis).
 
 ### 13.01.26
 #### Matin
