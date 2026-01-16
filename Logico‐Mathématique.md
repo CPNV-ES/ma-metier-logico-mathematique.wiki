@@ -32,6 +32,7 @@ Camille écrit la documentation et se charge également du backend.
 #### 3.3.1 Microsoft Teams
 Un canal Teams est utilisé pour faciliter la communication entre les membres du groupes et partager divers documents et ressources. Il permet aussi une communication plus simple avec le chef de projet Julien Savary.
 #### 3.3.2 GitHub
+Nous utilisons GitHub pour travailler sur notre code de manière collaborative et pouvoir gérer les versions.
 #### 3.3.3 GitHub Projects
 GitHub Projects est utilisé pour gérer les tâches, qui fait quoi et leur avancée. C'est Julien qui se charge majoritairement de la rédaction des issues et user stories.
 ### 3.4 Planification (jalons, sprints, livrables)
