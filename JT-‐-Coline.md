@@ -16,4 +16,8 @@ Cours théoriques (pas d'avancée pour le projet).
 #### Matin
 Finalisation de la première maquette, première réunion avec les clientes, début de la remodélisation de la maquette.
 #### après-midi
+
+### 15.01.2026
+#### Matin
+Remodélisation de la maquette, 
 Remodélisation de la maquette, réunion de groupe.
