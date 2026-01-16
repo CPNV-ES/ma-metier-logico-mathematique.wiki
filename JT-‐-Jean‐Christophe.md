@@ -13,3 +13,5 @@ Réalisation du MCD
 ### 15.01.26
 #### Matin
 Réalisation du MLD
+#### Après-midi
+Apprendre Tailwindcss
