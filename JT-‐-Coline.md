@@ -16,8 +16,10 @@ Cours théoriques (pas d'avancée pour le projet).
 #### Matin
 Finalisation de la première maquette, première réunion avec les clientes, début de la remodélisation de la maquette.
 #### après-midi
+Remodélisation de la maquette, réunion de groupe.
 
 ### 15.01.2026
 #### Matin
-Remodélisation de la maquette, 
-Remodélisation de la maquette, réunion de groupe.
+Remodélisation de la maquette. Installation de PHP, Composer et Laravel 12 (par Julien).
+#### Après-midi
+Envoi de la maquette remodelée aux clientes, prise en main de la bibliothèque Tailwind CSS.
