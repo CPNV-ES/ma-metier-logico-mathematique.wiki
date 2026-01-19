@@ -1,6 +1,15 @@
 # Journal de travail MA-Métier
 ## Semaine 1
+
+### 12.01.26
+#### Matin
+Cours théorique
+#### Après-midi
+Cours théorique
+
 ### 13.01.26
+#### Matin
+Cours théorique
 #### Après-midi
 Prise de connaissance du cahier des charges 
 
@@ -15,3 +24,15 @@ Réalisation du MCD
 Réalisation du MLD
 #### Après-midi
 Apprendre Tailwindcss
+
+### 16.01.26
+#### Matin
+Création de la page d'accueil en tailwindcss
+#### Après-midi
+Création de la page d'accueil en tailwindcss
+
+### 19.01.26
+#### Matin
+Création de la page d'accueil en tailwindcss
+#### Après-midi
+Cours théorique
