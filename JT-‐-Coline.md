@@ -23,3 +23,8 @@ Remodélisation de la maquette, réunion de groupe.
 Remodélisation de la maquette. Installation de PHP, Composer et Laravel 12 (par Julien).
 #### Après-midi
 Envoi de la maquette remodelée aux clientes, prise en main de la bibliothèque Tailwind CSS.
+### 16.01.2026
+#### Matin
+Pratique de Tailwind en attendant le retour des clientes.
+#### Après-midi
+Prise de connaissance des retours des clientes, modification de la maquette.
