@@ -8,12 +8,15 @@ Attributions des issues et meeting avec M.Savary pour mise au point de l'avancem
 
 ### 15.01.26
 #### Matin
-Mise en place de l'enviroment de développement de chacun des poste de travail.
+Mise en place de l'environnent de développement de chacun des poste de travail.
 #### Après-midi
+Review de la base de données et meeting avec M.Savary
 
 ### 16.01.26
 #### Matin
+Finalisation de la conception de la base de données, review figma, review feature backend de la homepage.
 #### Après-midi
+Implémentation de la db avec Laravel.
 
 ## Semaine 2
 
