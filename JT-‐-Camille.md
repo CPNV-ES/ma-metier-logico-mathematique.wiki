@@ -37,3 +37,8 @@
 #### Matin
 - J'ai modifié le document Figma pour être sur que les clientes s'y retrouve et les ai contactées.
 #### Après-midi
+- J'ai regardé Julien faire la BD.
+
+### 19.01.26
+#### Matin
+- On peut désormais se connecter à une classe selon le code de classe. Les erreurs sont gérées.
