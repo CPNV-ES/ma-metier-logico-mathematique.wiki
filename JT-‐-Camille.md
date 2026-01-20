@@ -42,3 +42,12 @@
 ### 19.01.26
 #### Matin
 - On peut désormais se connecter à une classe selon le code de classe. Les erreurs sont gérées.
+#### Après-midi
+- Début de l'affichage des élèves selon la classe à laquelle ils appartiennent.
+
+### 20.01.26
+#### Matin
+- Gestion de l'affichage des élèves et accès à une page individuelle.
+#### Après-midi
+- Affichage des différentes catégories de jeux.¨
+- Affichage des différents types de jeux et leur niveaux.
