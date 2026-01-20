@@ -28,3 +28,5 @@ Envoi de la maquette remodelée aux clientes, prise en main de la bibliothèque 
 Pratique de Tailwind en attendant le retour des clientes.
 #### Après-midi
 Prise de connaissance des retours des clientes, modification de la maquette.
+### 19.01.2026
+#### Matin
