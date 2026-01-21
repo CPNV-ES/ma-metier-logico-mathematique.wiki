@@ -30,6 +30,7 @@ Pratique de Tailwind en attendant le retour des clientes.
 #### Après-midi
 Prise de connaissance des retours des clientes, modification de la maquette.
 
+## Semaine 2
 ### 19.01.2026
 #### Matin
 Modification de la maquette.
