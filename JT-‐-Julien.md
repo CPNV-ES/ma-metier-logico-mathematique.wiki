@@ -36,4 +36,10 @@ Mise en place des seeder pour la base de données, ainsi que des modification de
 Meeting avec Monsieur Savary, écriture des issues : 
 - Ajouter des classes
 - Ajouter élèves
+
+### 22.01.26
+#### Matin
+Meeting avec Coline pour le démarrage de l'issue frontend.
+#### Après-midi
+
  
