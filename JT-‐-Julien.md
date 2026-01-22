@@ -22,12 +22,18 @@ Implémentation de la db avec Laravel.
 
 ### 19.01.26
 #### Matin
+Réécriture de l'issue maquette figma avec les modification apportée par les cliente.
 #### Après-midi
+Finalisation de la review du backend homepage.
 
 ### 20.01.26
-#### Matin
-#### Après-midi
+Cours branche générale
 
 ### 21.01.26
 #### Matin
+Mise en place des seeder pour la base de données, ainsi que des modification de la base de donnée afin d'ajouter des images au élèves ainsi qu'au catégorie.
 #### Après-midi
+Meeting avec Monsieur Savary, écriture des issues : 
+- Ajouter des classes
+- Ajouter élèves
+ 
