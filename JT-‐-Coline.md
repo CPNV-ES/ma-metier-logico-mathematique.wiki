@@ -42,3 +42,9 @@ Modification de la maquette.
 Finalisation de la maquette, Pratique de Tailwind (en essayant de recréer le design de la maquette).
 #### Après-midi
 Cours théoriques (pas d'avancée sur le projet).
+
+### 21.01.2026
+#### Matin
+Pratique de Tailwind (en essayant de recréer le design de la maquette).
+#### Après-midi
+Pratique de Tailwind, réunion de groupe.
