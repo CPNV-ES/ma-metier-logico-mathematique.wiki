@@ -48,3 +48,13 @@ Cours théoriques (pas d'avancée sur le projet).
 Pratique de Tailwind (en essayant de recréer le design de la maquette).
 #### Après-midi
 Pratique de Tailwind, réunion de groupe.
+
+### 22.01.2026
+#### Matin
+Design de la page "Élèves_choix_profil" du site de math avec Tailwind CSS
+#### Après-midi
+Design et rendu de la page "Élève_choix_profil", design de la page "Espace maîtres(ses)" avec Tailwind CSS.
+
+### 23.01.2026
+#### Matin
+Design et rendu de la page "Espace maîtres(ses)".
