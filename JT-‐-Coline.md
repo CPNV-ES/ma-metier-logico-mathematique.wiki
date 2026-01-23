@@ -59,3 +59,4 @@ Design et rendu de la page "Élève_choix_profil", design de la page "Espace ma�
 #### Matin
 Design et rendu de la page "Espace maîtres(ses)".
 #### Après-midi
+Design de la page "Choix du niveau" avec Tailwind CSS.
