@@ -49,5 +49,27 @@
 #### Matin
 - Gestion de l'affichage des élèves et accès à une page individuelle.
 #### Après-midi
-- Affichage des différentes catégories de jeux.¨
+- Affichage des différentes catégories de jeux.
 - Affichage des différents types de jeux et leur niveaux.
+
+### 21.01.26
+#### Matin
+- En attente des modifications de la base.
+#### Après-midi
+- Réunion avec notre chef de projet.
+- Préparation de la page des enseignants.
+
+### 22.01.26
+#### Matin
+- Début de travail sur la gestion des classes.
+
+### 23.01.26
+#### Matin
+- Fin de travail sur la gestion des classes.
+#### Après-midi
+- Début du travail sur la gestion des élèves.
+
+### 26.01.26
+#### Matin
+- Fin de travail sur la gestion des élèves.
+- Review avec Julien.
