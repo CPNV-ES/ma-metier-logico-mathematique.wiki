@@ -40,6 +40,21 @@ Meeting avec Monsieur Savary, écriture des issues :
 ### 22.01.26
 #### Matin
 Meeting avec Coline pour le démarrage de l'issue frontend.
+Démarrage de la partie gestion des exercice
 #### Après-midi
+Travail sur la partie gestion des exercice.
+
+### 23.01.26
+#### Matin
+Cours généraux
+#### Après-midi
+Meeting avec Coline pour la suite du travail.
+
+### 26.01.26
+#### Matin
+Review feature gestion des classes avec Camille.
+#### Après-midi
+Meeting avec Coline pour la suite du travail.
+
 
  
