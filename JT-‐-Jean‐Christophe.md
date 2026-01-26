@@ -5,7 +5,7 @@
 #### Matin
 Cours générale
 #### Après-midi
-Cours théorique
+Cours générale
 
 ### 13.01.26
 #### Matin
