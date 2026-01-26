@@ -3,13 +3,13 @@
 
 ### 12.01.26
 #### Matin
-Cours théorique
+Cours générale
 #### Après-midi
 Cours théorique
 
 ### 13.01.26
 #### Matin
-Cours théorique
+Cours générale
 #### Après-midi
 Prise de connaissance du cahier des charges 
 
@@ -35,11 +35,11 @@ Création de la page d'accueil en tailwindcss
 #### Matin
 Création de la page d'accueil en tailwindcss
 #### Après-midi
-Cours théorique
+Cours générale
 
 ### 20.01.26
 #### Matin
-Cours théorique
+Cours générale
 #### Après-midi
 FE page Création de compte d'enseignant
 
@@ -48,3 +48,21 @@ FE page Création de compte d'enseignant
 FE page Création de compte d'enseignant
 #### Après-midi
 FE page Création de compte d'enseignant
+
+### 22.01.26
+#### Matin
+FE page Connexion de compte d'enseignant
+#### Après-midi
+FE page Connexion de compte d'enseignant
+
+### 23.01.26
+#### Matin
+FE page Connexion de compte d'enseignant
+#### Après-midi
+Visite HEIG avec ma classe à Yverdon
+
+### 26.01.26
+#### Matin
+FE page Catégories de jeu
+#### Après-midi
+Congé
