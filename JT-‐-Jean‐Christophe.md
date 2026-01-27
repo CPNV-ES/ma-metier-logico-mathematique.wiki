@@ -66,3 +66,8 @@ Visite HEIG avec ma classe à Yverdon
 FE page Catégories de jeu
 #### Après-midi
 Congé
+
+### 27.01.26
+#### Matin
+Cours générale
+#### Après-midi
