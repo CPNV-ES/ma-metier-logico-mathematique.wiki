@@ -60,3 +60,12 @@ Design et rendu de la page "Élève_choix_profil", design de la page "Espace ma�
 Design et rendu de la page "Espace maîtres(ses)".
 #### Après-midi
 Design de la page "Choix du niveau" avec Tailwind CSS.
+
+### 26.01.2026
+#### Matin
+Cours théoriques (Pas d'avancée sur le projet).
+#### Après-midi
+Congé (Pas d'avancée sur le projet)
+
+### 27.01.2026
+#### Matin
