@@ -73,3 +73,20 @@
 #### Matin
 - Fin de travail sur la gestion des élèves.
 - Review avec Julien.
+#### Après-midi
+- Début du travail sur les statistiques des élèves.
+
+### 27.01.26
+#### Matin
+- Travail sur les statistiques des élèves.
+#### Après-midi
+- Fin de travail sur les statistiques des élèves.
+
+### 28.01.26
+#### Matin
+- Review des statistiques des élèves avec Julien.
+- Documentation.
+#### Après-midi
+- Réunion avec notre chef de projet.
+- Documentation.
+- Discussion du pitch.
