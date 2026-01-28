@@ -39,12 +39,12 @@ Laravel offre de meilleurs possibilités de gestions pour une application web. L
 
 ### 3.1 Rôles et responsabilités
 
-A rédiger
+*A rédiger* Jsp trop quoi mettre de plus ici qui n'est pas déjà au 3.2
 
 ### 3.2 Répartition des tâches
 
-Coline prépare le prototype figma pour pouvoir présenter la maquette aux clientes. Elle s'occupera également du visuel du frontend.
-Jean-Christophe s'occupe du MCD et MLD de notre base de données. Il rejoindra Coline pour le visuel du frontend.
+Coline prépare le prototype figma pour pouvoir présenter la maquette aux clientes. Elle s'occupe également du visuel du frontend.
+Jean-Christophe s'occupe du MCD et MLD de notre base de données. Il rejoint Coline pour le visuel du frontend.
 Julien gère l'équipe, les différents outils de gestion et met en place les environnements de travail. Il s'occupe également du backend et de l'insertion de la base de données sur Laravel.
 Camille écrit la documentation et se charge également du backend.
 
@@ -64,14 +64,14 @@ GitHub Projects est utilisé pour gérer les tâches, qui fait quoi et leur avan
 
 ### 3.4 Planification (jalons, sprints, livrables)
 
-A rédiger
+*A rédiger*
 
 
 ## 4. Développement
 
 ### 4.1 Architecture et organisation du code
 
-A rédiger
+Grâce à Laravel, nos fichiers sont organisés selon son système. Les pages qui contiennent le HTML et CSS sont dans le dossier views, les fichiers php qui gèrent les éléments précis du routing sont dans le dossier controller, le fichier qui liste les routes dans le dossier route, les validateurs de requêtes dans le dossier Request et les migrations dans le dossier DB. De cette façon, nous avons de nombreux fichiers contenant de fragment de code, arrangés selon leurs caractéristiques pour pouvoir les retrouver facilement.
 
 ### 4.2 Fonctionnalités réalisées
 
@@ -88,30 +88,30 @@ L'application permet de :
 
 ### 4.3 Tests et validation
 
-A rédiger
+*A rédiger*
 
 ### 4.4 Problèmes rencontrés et solutions
 
-A rédiger
+*A rédiger*
 
 ### 4.5 Communication avec la cliente (besoins, retours, décisions)
 
-A rédiger
+Lors de notre projet, nous avons eut le cahier des charges des clientes, l'avons analysés, puis avons eut un rendez-vous avec elles. Nous avons longuement discutés et fait des propositions, puis nous avons commencé le travail. Nous avons transmis le lien de notre maquette Figma à nos clientes pour qu'elles puissent nous faire des retours de l'idée et design du site. Grâce à cela, nous avons pu adapter notre site en conséquence.
 
 
 ## 5. Clôture
 
 ### 5.1 Livrables et déploiement
 
-A rédiger
+*A rédiger*
 
 ### 5.2 Bilan (objectifs atteints, limites)
 
-A rédiger
+Nos objectifs sont pour la majorité atteint. Nous avons réussi à implémenter presque toutes les fonctionnalités de base, qui prennent en charge les erreurs. Le temps et l'organisation de la semaine nous ont grandement limité dans l'avancée du projet. Nous avons tout de même pu accomplir une bonne partie du travail et en sommes fiers.
 
 ### 5.3 Perspectives d’amélioration
 
-A rédiger
+Notre projet est encore un chantier à terminer. Il faut toujours s'occuper de la partie création d'exercice, exécution de l'exercice par un élève et permettre le tri des statistiques par catégorie, type et niveau.
 
 
 ## 6. Conclusion
