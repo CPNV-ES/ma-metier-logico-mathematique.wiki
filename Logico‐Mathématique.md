@@ -37,11 +37,7 @@ Laravel offre de meilleurs possibilités de gestions pour une application web. L
 
 ## 3. Gestion de projet
 
-### 3.1 Rôles et responsabilités
-
-*A rédiger* Jsp trop quoi mettre de plus ici qui n'est pas déjà au 3.2
-
-### 3.2 Répartition des tâches
+### 3.1 Rôles et responsabilités, Répartition des tâches
 
 Coline prépare le prototype figma pour pouvoir présenter la maquette aux clientes. Elle s'occupe également du visuel du frontend.
 Jean-Christophe s'occupe du MCD et MLD de notre base de données. Il rejoint Coline pour le visuel du frontend.
@@ -86,15 +82,7 @@ L'application permet de :
 - Choisir une catégorie de jeu.
 - Choisir le niveau selon le type de jeu.
 
-### 4.3 Tests et validation
-
-*A rédiger*
-
-### 4.4 Problèmes rencontrés et solutions
-
-*A rédiger*
-
-### 4.5 Communication avec la cliente (besoins, retours, décisions)
+### 4.4 Communication avec la cliente (besoins, retours, décisions)
 
 Lors de notre projet, nous avons eut le cahier des charges des clientes, l'avons analysés, puis avons eut un rendez-vous avec elles. Nous avons longuement discutés et fait des propositions, puis nous avons commencé le travail. Nous avons transmis le lien de notre maquette Figma à nos clientes pour qu'elles puissent nous faire des retours de l'idée et design du site. Grâce à cela, nous avons pu adapter notre site en conséquence.
 
@@ -103,7 +91,7 @@ Lors de notre projet, nous avons eut le cahier des charges des clientes, l'avons
 
 ### 5.1 Livrables et déploiement
 
-*A rédiger*
+Une release sera effectuée le jour du rendu du projet afin de disposer d’une version stable de l’application partiellement implémentée sur la branche main. Cette release correspondra à un tag Git, accompagné d’un changelog (fonctionnalités livrées, limites connues) et sera alignée avec l’état validé en recette.
 
 ### 5.2 Bilan (objectifs atteints, limites)
 
