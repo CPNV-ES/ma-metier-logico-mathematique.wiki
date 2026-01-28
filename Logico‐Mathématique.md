@@ -64,7 +64,7 @@ GitHub Projects est utilisé pour gérer les tâches, qui fait quoi et leur avan
 
 ### 3.4 Planification (jalons, sprints, livrables)
 
-*A rédiger*
+Les sprints ont été planifiés sur une base hebdomadaire. Les revues étaient réalisées en continu afin d’obtenir des retours réguliers et d’optimiser l’apprentissage de nouvelles technologies.
 
 
 ## 4. Développement
