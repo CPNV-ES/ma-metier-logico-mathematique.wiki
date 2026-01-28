@@ -54,7 +54,30 @@ Meeting avec Coline pour la suite du travail.
 #### Matin
 Review feature gestion des classes avec Camille.
 #### Après-midi
-Meeting avec Coline pour la suite du travail.
+Congé
+
+### 27.01.26
+Branche générale.
+
+### 28.01.26
+#### Matin
+Review statistique des élèves et documentations technique.
+#### Après-midi
+Review et mise au point avec Julien Savary.
+
+### 29.01.26
+#### Matin
+Préparation du pitch et documentations technique.
+#### Après-midi
+Porte ouverte.
+
+
+### 29.01.26
+Présentation.
+
+
+
+
 
 
  
