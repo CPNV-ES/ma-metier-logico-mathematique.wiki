@@ -69,3 +69,6 @@ Congé (Pas d'avancée sur le projet)
 
 ### 27.01.2026
 #### Matin
+Design et rendu de la page "choix du niveau" avec Tailwind CSS. Prise en main de PHP.
+#### Après-midi
+Cours théoriques (Pas d'avancée sur le projet).
