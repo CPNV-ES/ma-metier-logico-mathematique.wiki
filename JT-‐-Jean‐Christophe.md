@@ -31,6 +31,8 @@ Création de la page d'accueil en tailwindcss
 #### Après-midi
 Création de la page d'accueil en tailwindcss
 
+## Semaine 2
+
 ### 19.01.26
 #### Matin
 Création de la page d'accueil en tailwindcss
@@ -60,6 +62,8 @@ FE page Connexion de compte d'enseignant
 FE page Connexion de compte d'enseignant
 #### Après-midi
 Visite HEIG avec ma classe à Yverdon
+
+## Semaine 3
 
 ### 26.01.26
 #### Matin
