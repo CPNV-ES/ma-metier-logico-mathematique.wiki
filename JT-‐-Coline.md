@@ -72,3 +72,9 @@ Congé (Pas d'avancée sur le projet)
 Design et rendu de la page "choix du niveau" avec Tailwind CSS. Prise en main de PHP.
 #### Après-midi
 Cours théoriques (Pas d'avancée sur le projet).
+
+### 28.01.2026
+#### Matin
+Prise en main de PHP, design des pages "gestions de classes" et "gestions des élèves".
+#### Après-midi
+Réunion de groupe, design des pages "gestions de classes" et "gestion des élèves".
