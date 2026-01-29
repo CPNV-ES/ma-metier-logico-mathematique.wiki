@@ -79,7 +79,7 @@ FE Gestion informations élève
 #### Après-midi
 FE Statistiques élève
 
-### 28.01.26
+### 29.01.26
 #### Matin
 FE Statistiques élève
 #### Après-midi
