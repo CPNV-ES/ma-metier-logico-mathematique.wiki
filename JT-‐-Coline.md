@@ -61,6 +61,7 @@ Design et rendu de la page "Espace maîtres(ses)".
 #### Après-midi
 Design de la page "Choix du niveau" avec Tailwind CSS.
 
+## Semaine 3
 ### 26.01.2026
 #### Matin
 Cours théoriques (Pas d'avancée sur le projet).
