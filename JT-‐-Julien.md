@@ -67,7 +67,7 @@ Review et mise au point avec Julien Savary.
 
 ### 29.01.26
 #### Matin
-Préparation du pitch et documentations technique.
+Préparation du pitch et documentations technique. Review frontend Coline et Jean-Christophe.
 #### Après-midi
 Porte ouverte.
 
