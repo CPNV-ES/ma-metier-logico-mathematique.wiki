@@ -90,3 +90,7 @@
 - Réunion avec notre chef de projet.
 - Documentation.
 - Discussion du pitch.
+
+### 29.01.2026
+#### Matin
+- Review des principes à présenter lors du pitch avec Julien
