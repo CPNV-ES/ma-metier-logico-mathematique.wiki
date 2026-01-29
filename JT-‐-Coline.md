@@ -79,3 +79,6 @@ Cours théoriques (Pas d'avancée sur le projet).
 Prise en main de PHP, design des pages "gestions de classes" et "gestions des élèves".
 #### Après-midi
 Réunion de groupe, design des pages "gestions de classes" et "gestion des élèves".
+
+### 29.01.2026
+#### Matin
