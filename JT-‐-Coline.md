@@ -82,4 +82,5 @@ Réunion de groupe, design des pages "gestions de classes" et "gestion des élè
 
 ### 29.01.2026
 #### Matin
-Design et rendu des pages "gestions de classes" et "gestion des élèves", review et modifications mineurs des pages dont j'ai personnellement fait le design. 
+Design et rendu des pages "gestions de classes" et "gestion des élèves", review et modifications mineurs des pages dont j'ai personnellement fait le design.
+#### Après-midi
