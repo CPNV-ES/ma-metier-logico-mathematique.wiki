@@ -71,3 +71,16 @@ Congé
 #### Matin
 Cours générale
 #### Après-midi
+Apprendre php
+
+### 28.01.26
+#### Matin
+FE Gestion informations élève
+#### Après-midi
+FE Statistiques élève
+
+### 28.01.26
+#### Matin
+FE Statistiques élève
+#### Après-midi
+Portes ouvertes
