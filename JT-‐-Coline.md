@@ -89,3 +89,5 @@ Portes ouvertes (présentation de notre projet et visite des autres).
 ### 30.01.2026
 #### Matin
 Cours de sport et portes ouvertes.
+#### Après-midi
+Pitch et fin de projet.
