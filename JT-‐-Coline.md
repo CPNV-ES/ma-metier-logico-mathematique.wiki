@@ -51,13 +51,13 @@ Pratique de Tailwind, réunion de groupe.
 
 ### 22.01.2026
 #### Matin
-Design de la page "Élèves_choix_profil" du site de math avec Tailwind CSS
+Design de la page "Élèves_choix_profil" du site de math avec Tailwind CSS.
 #### Après-midi
 Design et rendu de la page "Élève_choix_profil", design de la page "Espace maîtres(ses)" avec Tailwind CSS.
 
 ### 23.01.2026
 #### Matin
-Design et rendu de la page "Espace maîtres(ses)".
+Cours de sport, design et rendu de la page "Espace maîtres(ses)".
 #### Après-midi
 Design de la page "Choix du niveau" avec Tailwind CSS.
 
@@ -84,3 +84,8 @@ Réunion de groupe, design des pages "gestions de classes" et "gestion des élè
 #### Matin
 Design et rendu des pages "gestions de classes" et "gestion des élèves", review et modifications mineurs des pages dont j'ai personnellement fait le design.
 #### Après-midi
+Portes ouvertes (présentation de notre projet et visite des autres).
+
+### 30.01.2026
+#### Matin
+Cours de sport et portes ouvertes.
